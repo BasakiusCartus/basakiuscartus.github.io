@@ -7,7 +7,7 @@
 <nav><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#escritos">Escritos</a><a href="#contacto">Contacto</a></nav></header>
 <main>
 <section id="inicio" class="hero"><p class="tag">Ciencia Política · Finanzas · Escritura</p>
-<h1>Explico economía e inversión con claridad y construyo proyectos digitales.</h1>
+<h1>Explico instituciones, economía e inversión con claridad y construyo proyectos digitales.</h1>
 <p><a class="btn" href="#proyectos">Ver proyectos</a> <a class="btn alt" href="https://www.linkedin.com/in/juan-pérez-b86360366" target="_blank" rel="noopener">LinkedIn</a></p></section>
 <section id="sobre-mi"><h2>Sobre mí</h2>
 <p>Estoy terminando de estudiar Ciencia Política por la Universidade de Santiago de Compostela, leo filosofía e historia y formo en economía a quien quiere entender mejor cómo funciona la política y el sistema financiero. A mi juicio, las finanzas personales son una cuestión cultural y de autonomía personal. Esa idea vertebra el enfoque de mis proyectos.</p>
