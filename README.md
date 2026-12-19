@@ -8,7 +8,7 @@
 <main>
 <section id="inicio" class="hero"><p class="tag">Ciencia Política · Finanzas · Escritura</p>
 <h1>Explico instituciones, economía e inversión con claridad y construyo proyectos digitales.</h1>
-<p><a class="btn" href="#proyectos">Ver proyectos</a> <a class="btn alt" href="https://www.linkedin.com/in/juan-pérez-b86360366" target="_blank" rel="noopener">LinkedIn</a></p></section>
+<p><a class="btn" href="#proyectos">Ver proyectos</a> <a class="btn alt" href="https://www.linkedin.com/in/juan-perez-rodriguez-moret" target="_blank" rel="noopener">LinkedIn</a></p></section>
 <section id="sobre-mi"><h2>Sobre mí</h2>
 <p>Estoy terminando de estudiar Ciencia Política por la Universidade de Santiago de Compostela, leo filosofía e historia y formo en economía a quien quiere entender mejor cómo funciona la política y el sistema financiero. A mi juicio, las finanzas personales son una cuestión cultural y de autonomía personal. Esa idea vertebra el enfoque de mis proyectos.</p>
 <p>Faro Operativo es un proyecto en validación para pequeños negocios, que pronto se explicará.</p></section>
@@ -31,5 +31,5 @@
 <li><a href="https://www.campusybolsa.es/p/los-sesgos-cognitivos-y-la-inversion">Los sesgos cognitivos y la inversión</a></li>
 <li><a href="https://www.campusybolsa.es/p/como-se-toman-decisiones-en-la-politica">Cómo se toman las decisiones en la política</a></li>
 <li><a href="https://www.campusybolsa.es/p/lo-que-significa-chat-control">Lo que significa Chat Control</a></li></ul></section>
-<section id="contacto"><h2>Contacto</h2><p>Escríbeme a <a href="mailto:contacto@juanperezrodriguez-moret.com">contacto@juanperezrodriguez-moret.com</a> o conecta en <a href="https://www.linkedin.com/in/juan-pérez-b86360366">LinkedIn</a>.</p></section>
+<section id="contacto"><h2>Contacto</h2><p>Escríbeme a <a href="mailto:contacto@juanperezrodriguez-moret.com">contacto@juanperezrodriguez-moret.com</a> o conecta en <a href="https://www.linkedin.com/in/juan-perez-rodriguez-moret">LinkedIn</a>.</p></section>
 </main><footer>© 2026 Juan Pérez Rodríguez-Moret</footer></body></html>
